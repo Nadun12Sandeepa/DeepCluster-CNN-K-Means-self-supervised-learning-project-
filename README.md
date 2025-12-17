@@ -1,6 +1,6 @@
 # DeepCluster: Self-Supervised Image Representation Learning
 
-![DeepCluster Banner](banner.png) <!-- optional -->
+
 
 ## 🚀 Overview
 
